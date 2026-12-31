@@ -2,7 +2,13 @@
 
 This is a list of features for the website.
 
+This is a mobile-first site.
+
 ## Changes log
+
+### 2026-12-31 (2)
+
+- Fixed: site would not scroll (especially noticeable on mobile). The previous `index.html` upload had been whitespace-minified, which stripped the newlines inside the inline `<script>`; the script's `//` line comments then swallowed the rest of the code, so the script never ran and the scroll spacer never got a height. Restored the original un-minified `index.html` (keeping the new title and favicon links) — the page scrolls again on all devices.
 
 ### 2026-12-31
 
